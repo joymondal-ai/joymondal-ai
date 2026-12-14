@@ -4,6 +4,8 @@ I make AI videos, motion graphics and ad creatives for brands, and I build the s
 
 I'm based in Khulna, Bangladesh, and I run **[AI Xperts Hub](https://aixpertshub.com)**, my AI content and video studio. Most of my clients are international e-commerce, jewelry and wellness brands.
 
+On Upwork I'm **Top Rated**, with a 100% Job Success Score and 30+ completed projects.
+
 ### What I work on
 
 - **AI video generation:** product films, short cinematic pieces and storytelling ads with Veo 3, Kling, Runway and HeyGen
@@ -20,7 +22,7 @@ I'm based in Khulna, Bangladesh, and I run **[AI Xperts Hub](https://aixpertshub
 
 - 🌐 Portfolio: [joymondal-ai.github.io](https://joymondal-ai.github.io)
 - 🏢 Studio: [aixpertshub.com](https://aixpertshub.com)
-- 🎬 Fiverr: [fiverr.com/jwithai](https://www.fiverr.com/jwithai)
+- 💼 Upwork: [Top Rated profile](https://www.upwork.com/freelancers/~01b1509daf33d63400)
 - 𝕏 [@joy_9790](https://x.com/joy_9790)
 - 📸 [Instagram](https://www.instagram.com/joy_the_g/)
 
