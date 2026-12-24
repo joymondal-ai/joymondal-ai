@@ -1,10 +1,6 @@
-<a href="https://www.upwork.com/freelancers/~01b1509daf33d63400"><img src="assets/banner.svg" alt="Joy Mondal: AI video ads, motion graphics and automation. Top Rated on Upwork, 100% Job Success, 30+ projects completed." width="100%"></a>
+<a href="https://www.upwork.com/freelancers/~01b1509daf33d63400"><img src="assets/banner.svg" alt="Joy Mondal: AI video ads, motion graphics and automation. Available for freelance projects on Upwork." width="100%"></a>
 
-<p align="center">
-  <a href="https://www.upwork.com/freelancers/~01b1509daf33d63400"><img src="assets/hire.svg" alt="Hire me on Upwork" height="46"></a>
-  &nbsp;
-  <a href="https://joymondal-ai.github.io"><img src="assets/portfolio.svg" alt="See my portfolio" height="46"></a>
-</p>
+<a href="https://www.upwork.com/freelancers/~01b1509daf33d63400"><img src="assets/upwork.svg" alt="Hire me on Upwork: Top Rated freelancer, 100% Job Success Score, 30+ projects completed" width="100%"></a>
 
 I'm **Joy Mondal**, an AI video creator, motion graphics editor and automation developer from Khulna, Bangladesh. I make ads and product films for e-commerce, jewelry and wellness brands, marketing agencies and creators around the world, and I build the tools that help them publish more.
 
@@ -47,7 +43,7 @@ Watch the full videos on [my Upwork profile](https://www.upwork.com/freelancers/
 
 Every video can be delivered in 9:16, 4:5, 1:1 and 16:9.
 
-## What clients say
+## What Upwork clients say
 
 > "Joy is a top-tier professional—fast, reliable, and dedicated to perfection."
 > <br>**Upwork client**, AI video Facebook ads
@@ -57,6 +53,8 @@ Every video can be delivered in 9:16, 4:5, 1:1 and 16:9.
 
 > "Great talent. I'll work with again."
 > <br>**Upwork client**, dietary supplement video ads
+
+**[Read all my reviews on Upwork](https://www.upwork.com/freelancers/~01b1509daf33d63400)**
 
 ## Open-source projects
 
@@ -88,4 +86,10 @@ Every video can be delivered in 9:16, 4:5, 1:1 and 16:9.
 
 Send me your product, your goal and where the video or tool will be used. I'll reply with ideas and a clear plan.
 
-**[Message me on Upwork](https://www.upwork.com/freelancers/~01b1509daf33d63400)** · [Portfolio](https://joymondal-ai.github.io) · [X](https://x.com/joy_9790) · [Instagram](https://www.instagram.com/joy_the_g/)
+<p>
+  <a href="https://www.upwork.com/freelancers/~01b1509daf33d63400"><img src="assets/hire.svg" alt="Hire me on Upwork" height="46"></a>
+  &nbsp;
+  <a href="https://joymondal-ai.github.io"><img src="assets/portfolio.svg" alt="See my portfolio" height="46"></a>
+</p>
+
+Also on [X](https://x.com/joy_9790) and [Instagram](https://www.instagram.com/joy_the_g/).
