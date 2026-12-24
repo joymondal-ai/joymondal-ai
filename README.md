@@ -6,6 +6,8 @@ I'm **Joy Mondal**, an AI video creator, motion graphics designer and video edit
 
 Need automation too? I have expertise in that as well, from video pipelines to AI chatbots and lead follow-up.
 
+**[▶ Watch my intro video](https://youtu.be/Scol6a199bc)** · [See my portfolio](https://joymondal-ai.github.io)
+
 ## Selected video work
 
 <table>
