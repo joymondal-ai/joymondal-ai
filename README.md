@@ -1,54 +1,91 @@
-<h1 align="left">Hi, I'm Joy 👋</h1>
+<a href="https://www.upwork.com/freelancers/~01b1509daf33d63400"><img src="assets/banner.svg" alt="Joy Mondal: AI video ads, motion graphics and automation. Top Rated on Upwork, 100% Job Success, 30+ projects completed." width="100%"></a>
 
-I make **AI video ads, motion graphics and product films** for brands and agencies, and I build the **automation** that lets them publish more of it: pipelines that turn one brief into a batch of ad concepts, one long video into a week of Shorts, and enquiries into booked calls.
+<p align="center">
+  <a href="https://www.upwork.com/freelancers/~01b1509daf33d63400"><img src="assets/hire.svg" alt="Hire me on Upwork" height="46"></a>
+  &nbsp;
+  <a href="https://joymondal-ai.github.io"><img src="assets/portfolio.svg" alt="See my portfolio" height="46"></a>
+</p>
 
-I'm based in Khulna, Bangladesh, and I run **[AI Xperts Hub](https://aixpertshub.com)**, a video production studio with an AI automation arm. Most of my clients are international e-commerce, jewelry and wellness brands, marketing agencies and creators.
+I'm **Joy Mondal**, an AI video creator, motion graphics editor and automation developer from Khulna, Bangladesh. I make ads and product films for e-commerce, jewelry and wellness brands, marketing agencies and creators around the world, and I build the tools that help them publish more.
 
-On Upwork I'm **Top Rated**, with a 100% Job Success Score and 30+ completed projects.
+## Selected video work
 
-### 🎬 What I do
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.upwork.com/freelancers/~01b1509daf33d63400"><img src="assets/jewelry-ring-3d-ad.jpg" alt="A ring photo beside a frame of the 3D video made from it" width="100%"></a>
+      <br><b>Ring photo to 3D video ad</b><br>One photo turned into a product film with a 360° rotation, macro shots and beat-synced cuts.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.upwork.com/freelancers/~01b1509daf33d63400"><img src="assets/motion-typography-ad.jpg" alt="Frame from a motion typography ad" width="100%"></a>
+      <br><b>Motion typography ad</b><br>A 74-second brand story with voiceover-synced motion design and custom illustrations.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.upwork.com/freelancers/~01b1509daf33d63400"><img src="assets/before-after-spokesperson.jpg" alt="Spokesperson video before and after editing" width="100%"></a>
+      <br><b>Spokesperson video, before and after</b><br>A raw phone clip turned into a polished video with clean cuts, text animation and better audio.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.upwork.com/freelancers/~01b1509daf33d63400"><img src="assets/ai-avatar-video-edit.jpg" alt="Frame from an AI avatar video with captions" width="100%"></a>
+      <br><b>AI avatar and video edit</b><br>AI avatars, realistic voiceovers and full edits with sound design for YouTube and social.
+    </td>
+  </tr>
+</table>
 
-- **AI video ads and UGC-style ads** for Meta, TikTok and YouTube, with hook variations for creative testing, in 9:16, 4:5, 1:1 and 16:9
-- **AI product and 3D product videos:** one product photo turned into a premium film, made for jewelry, beauty and e-commerce
-- **Motion graphics:** kinetic typography, explainers and brand reels in After Effects and Premiere Pro
-- **AI avatar and spokesperson videos**, YouTube and podcast editing, white-label production for agencies
-- **Video automation:** systems that plan, cut, caption and organise content at scale, with a human editor on every final cut
+Watch the full videos on [my Upwork profile](https://www.upwork.com/freelancers/~01b1509daf33d63400).
 
-### ⚙️ Video automation projects
+## What I can do for you
 
-Open source, tested, and running in minutes. Both work with or without an AI key.
+| You need | I deliver |
+|---|---|
+| **Ads that stop the scroll** | AI video and UGC-style ads for Meta, TikTok and YouTube, with several hooks to test |
+| **Product videos without a shoot** | Premium product and 3D films made from your existing photos |
+| **Motion graphics** | Kinetic typography, explainers and brand reels |
+| **Regular content or agency support** | Avatar videos, YouTube and podcast edits, white-label production |
+| **Less manual work** | AI chatbots, lead scoring, phone agents, and email and document automation |
+
+Every video can be delivered in 9:16, 4:5, 1:1 and 16:9.
+
+## What clients say
+
+> "Joy is a top-tier professional—fast, reliable, and dedicated to perfection."
+> <br>**Upwork client**, AI video Facebook ads
+
+> "Smart, fast, and talented - we highly recommend with 5 stars!"
+> <br>**Upwork client**, 45-second promo video
+
+> "Great talent. I'll work with again."
+> <br>**Upwork client**, dietary supplement video ads
+
+## Open-source projects
+
+**Video automation**
 
 | Project | What it does |
 |---|---|
-| **[AI Video Ad Factory](https://github.com/joymondal-ai/ai-video-ad-factory)** | One product brief in: angles, hooks, shot-by-shot scripts, AI video prompts, a claims check and 9:16 / 4:5 / 1:1 storyboard videos out |
-| **[AI Clip Repurposer](https://github.com/joymondal-ai/ai-clip-repurposer)** | Turns a podcast or YouTube video into captioned vertical Shorts and Reels: AI picks the moments, ffmpeg cuts them, and you approve from a review sheet |
+| [AI Video Ad Factory](https://github.com/joymondal-ai/ai-video-ad-factory) | Turns one product brief into ad hooks, scripts, AI video prompts and storyboard videos |
+| [AI Clip Repurposer](https://github.com/joymondal-ai/ai-clip-repurposer) | Turns a long video into captioned vertical Shorts and Reels |
 
-### 🤖 Business automation projects
-
-For brands that get more enquiries than their team can answer.
+**Business automation**
 
 | Project | What it does |
 |---|---|
-| **[AI Lead Qualifier](https://github.com/joymondal-ai/ai-lead-qualifier)** | Captures website leads, scores them 0-100 with AI, sends hot leads to Slack or a CRM, and drafts a personal follow-up email |
-| **[AI Support Chatbot](https://github.com/joymondal-ai/ai-support-chatbot)** | Answers customer questions from your own documents, with sources and human handoff, on your website and WhatsApp |
-| **[AI Voice Receptionist](https://github.com/joymondal-ai/ai-voice-receptionist)** | Answers phone calls 24/7, books appointments into real free slots, texts a confirmation and takes messages |
-| **[AI Inbox Assistant](https://github.com/joymondal-ai/ai-inbox-assistant)** | Sorts Gmail, pulls out to-dos and writes reply drafts in your voice. You review and send |
-| **[AI Document Extractor](https://github.com/joymondal-ai/ai-document-extractor)** | Turns invoice and receipt PDFs and photos into clean data, checks the totals, and exports to Excel, CSV or your accounting tool |
+| [AI Lead Qualifier](https://github.com/joymondal-ai/ai-lead-qualifier) | Scores website leads, alerts your team and drafts the follow-up |
+| [AI Support Chatbot](https://github.com/joymondal-ai/ai-support-chatbot) | Answers customers from your own documents, on your website and WhatsApp |
+| [AI Voice Receptionist](https://github.com/joymondal-ai/ai-voice-receptionist) | Answers calls 24/7, books appointments and takes messages |
+| [AI Inbox Assistant](https://github.com/joymondal-ai/ai-inbox-assistant) | Sorts Gmail, finds to-dos and drafts replies for you to review |
+| [AI Document Extractor](https://github.com/joymondal-ai/ai-document-extractor) | Turns invoices and receipts into clean, checked data |
+| [Face Guard](https://github.com/joymondal-ai/face-guard) | Consent-based camera attendance, visitor counts and unknown-person alerts |
 
-Need video, or the system behind it? **[Book a free call at aixpertshub.com](https://aixpertshub.com)**
+## Tools
 
-### Tools I use
+**Video:** Premiere Pro, After Effects, Veo, Kling, Seedance, Higgsfield, Runway, HeyGen, ElevenLabs, Midjourney
 
-**Video:** `Premiere Pro` `After Effects` `Veo` `Kling` `Seedance` `Higgsfield` `Runway` `HeyGen` `ElevenLabs` `Midjourney`
+**Automation:** Python, FastAPI, ffmpeg, Docker, Claude API, Twilio, WhatsApp Cloud API, Gmail API
 
-**Automation:** `Claude API` `Python` `ffmpeg` `FastAPI` `Twilio` `WhatsApp Cloud API` `Gmail API` `Docker`
+## Let's work together
 
-### Find my work
+Send me your product, your goal and where the video or tool will be used. I'll reply with ideas and a clear plan.
 
-- 🌐 Portfolio: [joymondal-ai.github.io](https://joymondal-ai.github.io)
-- 🏢 Studio: [aixpertshub.com](https://aixpertshub.com)
-- 💼 Upwork: [Top Rated profile](https://www.upwork.com/freelancers/~01b1509daf33d63400)
-- 𝕏 [@joy_9790](https://x.com/joy_9790)
-- 📸 [Instagram](https://www.instagram.com/joy_the_g/)
-
-I'm open to video projects, monthly creative retainers and automation builds. Message me on any of the links above.
+**[Message me on Upwork](https://www.upwork.com/freelancers/~01b1509daf33d63400)** · [Portfolio](https://joymondal-ai.github.io) · [X](https://x.com/joy_9790) · [Instagram](https://www.instagram.com/joy_the_g/)
