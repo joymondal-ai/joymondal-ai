@@ -105,4 +105,4 @@ Send me your product, your goal and where the video or tool will be used. I'll r
   <a href="https://joymondal-ai.github.io"><img src="assets/portfolio.svg" alt="See my portfolio" height="46"></a>
 </p>
 
-Also on [X](https://x.com/joy_9790) and [Instagram](https://www.instagram.com/joy_the_g/).
+Also on [LinkedIn](https://www.linkedin.com/in/joymondal-ai), [X](https://x.com/joy_9790) and [Instagram](https://www.instagram.com/joy_the_g/).
