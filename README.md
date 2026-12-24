@@ -9,6 +9,15 @@ I'm **Joy Mondal**, an AI video creator, motion graphics editor and automation d
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://www.upwork.com/services/product/video-audio-a-faceless-youtube-documentary-with-script-voiceover-and-sound-design-2133871196923972587?ref=project_share"><img src="assets/titanic-documentary.jpg" alt="Titanic archive photo from the documentary, with word-by-word captions" width="100%"></a>
+    </td>
+    <td width="50%" valign="top">
+      <b>Titanic documentary: the 1898 novel that predicted it</b><br>A faceless YouTube documentary built from real archive footage, with a story-driven script, deep voiceover, motion text, captions and full sound design.
+      <br><br><b><a href="https://www.upwork.com/services/product/video-audio-a-faceless-youtube-documentary-with-script-voiceover-and-sound-design-2133871196923972587?ref=project_share">Watch the sample and order yours on Upwork</a></b>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://www.upwork.com/freelancers/~01b1509daf33d63400"><img src="assets/jewelry-ring-3d-ad.jpg" alt="A ring photo beside a frame of the 3D video made from it" width="100%"></a>
       <br><b>Ring photo to 3D video ad</b><br>One photo turned into a product film with a 360° rotation, macro shots and beat-synced cuts.
     </td>
@@ -37,6 +46,7 @@ Watch the full videos on [my Upwork profile](https://www.upwork.com/freelancers/
 |---|---|
 | **Ads that stop the scroll** | AI video and UGC-style ads for Meta, TikTok and YouTube, with several hooks to test |
 | **Product videos without a shoot** | Premium product and 3D films made from your existing photos |
+| **Faceless YouTube documentaries** | Script, voiceover, archive footage, captions and sound design. [See the service](https://www.upwork.com/services/product/video-audio-a-faceless-youtube-documentary-with-script-voiceover-and-sound-design-2133871196923972587?ref=project_share) |
 | **Motion graphics** | Kinetic typography, explainers and brand reels |
 | **Regular content or agency support** | Avatar videos, YouTube and podcast edits, white-label production |
 | **Less manual work** | AI chatbots, lead scoring, phone agents, and email and document automation |
