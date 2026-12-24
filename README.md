@@ -1,8 +1,10 @@
-<a href="https://www.upwork.com/freelancers/~01b1509daf33d63400"><img src="assets/banner.svg" alt="Joy Mondal: AI video ads, motion graphics and automation. Available for freelance projects on Upwork." width="100%"></a>
+<a href="https://www.upwork.com/freelancers/~01b1509daf33d63400"><img src="assets/banner.svg" alt="Joy Mondal: AI video, motion graphics and video editing. Available for freelance projects on Upwork." width="100%"></a>
 
 <a href="https://www.upwork.com/freelancers/~01b1509daf33d63400"><img src="assets/upwork.svg" alt="Hire me on Upwork: Top Rated freelancer, 100% Job Success Score, 30+ projects completed" width="100%"></a>
 
-I'm **Joy Mondal**, an AI video creator, motion graphics editor and automation developer from Khulna, Bangladesh. I make ads and product films for e-commerce, jewelry and wellness brands, marketing agencies and creators around the world, and I build the tools that help them publish more.
+I'm **Joy Mondal**, an AI video creator, motion graphics designer and video editor from Khulna, Bangladesh. I make ads, product films and edited videos for e-commerce, jewelry and wellness brands, marketing agencies and creators around the world.
+
+Need automation too? I have expertise in that as well, from video pipelines to AI chatbots and lead follow-up.
 
 ## Selected video work
 
@@ -48,8 +50,9 @@ Watch the full videos on [my Upwork profile](https://www.upwork.com/freelancers/
 | **Product videos without a shoot** | Premium product and 3D films made from your existing photos |
 | **Faceless YouTube documentaries** | Script, voiceover, archive footage, captions and sound design. [See the service](https://www.upwork.com/services/product/video-audio-a-faceless-youtube-documentary-with-script-voiceover-and-sound-design-2133871196923972587?ref=project_share) |
 | **Motion graphics** | Kinetic typography, explainers and brand reels |
-| **Regular content or agency support** | Avatar videos, YouTube and podcast edits, white-label production |
-| **Less manual work** | AI chatbots, lead scoring, phone agents, and email and document automation |
+| **Video editing** | YouTube videos, podcasts, Reels and Shorts with clean cuts, captions and sound design |
+| **Regular content or agency support** | AI avatar videos and white-label production |
+| **Automation, if you need it** | AI chatbots, lead scoring, phone agents, and email and document automation |
 
 Every video can be delivered in 9:16, 4:5, 1:1 and 16:9.
 
